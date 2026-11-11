@@ -45,6 +45,7 @@ const {
 } = Astro.props;
 
 const pageTitle = title ? `${title} · ${SITE_TITLE}` : `${SITE_TITLE} — ${SITE_DESCRIPTION}`;
+const tabTitle = title ? `${title} · ${WORDMARK}` : WORDMARK;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 
 // Per-post image wins when it resolves to a public URL; otherwise the site card.
@@ -69,7 +70,7 @@ const year = new Date().getFullYear();
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{pageTitle}</title>
+    <title>{tabTitle}</title>
     <meta name="description" content={description} />
     <meta name="author" content={AUTHOR} />
     <meta name="color-scheme" content="dark light" />

@@ -2,8 +2,8 @@ export const SITE_TITLE = 'Tarek Ibrahim Salama';
 export const SITE_DESCRIPTION =
   'Security research, DFIR & malware analysis, and CTF writeups.';
 export const AUTHOR = 'Tarek Ibrahim Salama';
-// Shown top-left on every page. The handle, not the full name — SITE_TITLE
-// still carries the real name for <title>, OG tags and the footer.
+// Shown top-left and in browser tabs. SITE_TITLE keeps the real name for
+// sharing and RSS metadata; AUTHOR is used in the footer.
 export const WORDMARK = 'Immortal-ibr';
 
 // Hero copy — plain and factual. Your own framing from GitHub, not a slogan.
