@@ -31,6 +31,7 @@ interface Props {
    * Research post. Pages that know their section say so explicitly.
    */
   navHref?: string;
+  showFooter?: boolean;
 }
 
 const {
@@ -42,6 +43,7 @@ const {
   ambient = 'video',
   pose = 0,
   navHref,
+  showFooter = true,
 } = Astro.props;
 
 const pageTitle = title ? `${title} · ${SITE_TITLE}` : `${SITE_TITLE} — ${SITE_DESCRIPTION}`;
@@ -144,19 +146,21 @@ const year = new Date().getFullYear();
       <slot />
     </main>
 
-    <footer class="site">
-      <div class="wrap">
-        <span>© {year} {AUTHOR}</span>
-        <span class="social">
-          {SOCIAL_LINKS.map((s) => (
-            <a href={s.href} rel="me noopener noreferrer" target="_blank" aria-label={s.label} title={s.label}>
-              <SocialIcon name={s.label} />
-            </a>
-          ))}
-          <a href={url('/rss.xml')} aria-label="RSS" title="RSS"><SocialIcon name="RSS" /></a>
-        </span>
-      </div>
-    </footer>
+    {showFooter && (
+      <footer class="site">
+        <div class="wrap">
+          <span>© {year} {AUTHOR}</span>
+          <span class="social">
+            {SOCIAL_LINKS.map((s) => (
+              <a href={s.href} rel="me noopener noreferrer" target="_blank" aria-label={s.label} title={s.label}>
+                <SocialIcon name={s.label} />
+              </a>
+            ))}
+            <a href={url('/rss.xml')} aria-label="RSS" title="RSS"><SocialIcon name="RSS" /></a>
+          </span>
+        </div>
+      </footer>
+    )}
 
     <script>
       // ClientRouter swaps the DOM on navigation, so anything that touches it

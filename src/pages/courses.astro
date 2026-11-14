@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+const courses = [
+  {
+    title: 'Windows Registry Forensics',
+    platform: 'Hackena',
+    description: 'Use Registry hives, keys, values, logs and timestamps to investigate a recurring Windows case. Trace user activity, removable devices, program execution and persistence, then compare each finding with other Windows artifacts.',
+    href: 'https://hackena.io/courses/f46c55d7-8bbc-4d51-ba39-99a8bea2faca',
+  },
+];
+---
+
+<Base title="Courses" description="Cybersecurity courses by Tarek Ibrahim Salama." navHref="courses/">
+  <div class="wrap">
+    <header class="page-head">
+      <p class="eyebrow">Learning</p>
+      <h1>Courses</h1>
+      <p class="blurb">Structured security courses I've released.</p>
+    </header>
+
+    <div class="course-list">
+      {courses.map((course) => (
+        <article class="course-card">
+          <div class="course-card-body">
+            <div class="course-card-heading">
+              <p class="course-platform">{course.platform} / Course</p>
+              <h2><a href={course.href} target="_blank" rel="noopener noreferrer">{course.title}</a></h2>
+            </div>
+            <p class="course-description">{course.description}</p>
+            <a class="course-cta" href={course.href} target="_blank" rel="noopener noreferrer">
+              View course on {course.platform} <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</Base>

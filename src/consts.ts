@@ -18,6 +18,7 @@ export const NAV_LINKS = [
   { href: 'blog/', label: 'Blog' },
   { href: 'research/', label: 'Research' },
   { href: 'tools/', label: 'Tools' },
+  { href: 'courses/', label: 'Courses' },
   { href: 'about/', label: 'About' },
 ];
 

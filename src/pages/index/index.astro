@@ -1,0 +1,67 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import SocialIcon from '../../components/SocialIcon.astro';
+import ThemeToggle from '../../components/ThemeToggle.astro';
+import portrait from '../../assets/images/portrait.jpg';
+import { SOCIAL_LINKS, WORDMARK } from '../../consts';
+import { url } from '../../utils';
+
+const onSite = [
+  { label: 'Research', detail: 'Investigations and experiments', href: url('research/') },
+  { label: 'Blog', detail: 'Articles and CTF writeups', href: url('blog/') },
+  { label: 'Tools', detail: 'Projects and utilities', href: url('tools/') },
+  { label: 'Courses', detail: 'Security courses', href: url('courses/') },
+  { label: 'About', detail: 'Background and experience', href: url('about/') },
+  { label: 'Home', detail: 'The main site', href: url('') },
+];
+
+const social = (label: string) => SOCIAL_LINKS.find((link) => link.label === label)!;
+const elsewhere = [
+  social('GitHub'),
+  social('LinkedIn'),
+  { label: 'X', href: 'https://x.com/Tarek_ibr_' },
+  social('Medium'),
+  social('Discord'),
+  social('Email'),
+];
+---
+
+<Base title="Index" description="Tarek Ibrahim Salama — research, writing, courses, projects, and social links." ambient="video" navHref="index/" showFooter={false}>
+  <header class="linkindex-topbar" slot="hero">
+    <a class="logo" href={url('')}>{WORDMARK}</a>
+    <ThemeToggle />
+  </header>
+
+  <div class="doc-panel linkindex">
+    <div class="linkindex-profile">
+      <header class="linkindex-intro">
+        <Image src={portrait} alt="Portrait of Tarek Ibrahim Salama" class="linkindex-portrait" width={132} height={132} loading="eager" />
+        <div class="linkindex-intro-copy">
+          <h1>Tarek Ibrahim Salama</h1>
+          <p>Digital forensics · hardware/software security</p>
+        </div>
+      </header>
+      <nav class="linkindex-socials" aria-label="Other platforms">
+        {elsewhere.map(({ label, href }) => (
+          <a href={href} target={label === 'Email' ? undefined : '_blank'} rel={label === 'Email' ? undefined : 'me noopener noreferrer'} aria-label={label === 'X' ? 'X' : undefined}>
+            <SocialIcon name={label} />{label !== 'X' && <span>{label}</span>}
+          </a>
+        ))}
+      </nav>
+      <p class="linkindex-description">I'm a computer engineering student and cybersecurity researcher focused on digital forensics and systems security. I build tools and write about what I find.</p>
+    </div>
+
+    <section class="linkindex-directory" aria-labelledby="linkindex-site-title">
+      <h2 id="linkindex-site-title">Explore</h2>
+      <nav class="linkindex-links" aria-label="On this site">
+        {onSite.map(({ label, detail, href }) => (
+          <a href={href} class="linkindex-link">
+            <strong>{label}</strong>
+            <span>{detail}</span>
+          </a>
+        ))}
+      </nav>
+    </section>
+  </div>
+</Base>
