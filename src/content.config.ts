@@ -14,6 +14,8 @@ const posts = defineCollection({
     tags: z.array(z.string()).optional().default([]),
     category: z.string().optional().default('Journal'),
     draft: z.boolean().optional().default(false),
+    // Let long technical posts keep the sidebar at section level.
+    tocDepth: z.number().int().min(2).max(3).optional().default(3),
     // Float a post to the featured (big) slot on the blog index. If nothing is
     // pinned, the newest post takes that slot instead.
     pinned: z.boolean().optional().default(false),

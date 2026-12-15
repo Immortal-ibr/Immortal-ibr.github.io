@@ -4,7 +4,7 @@ published: 2026-11-01
 description: "Close, reload, navigation, and Temporary Chat captures show when ChatGPT text remains in RAM without a reconstructable turn."
 tags: [DFIR, Memory Forensics, Browser Forensics, Windows, ChatGPT, Volatility]
 category: Research
-image: /covers/post-chatgpt-windows-ram-memory-layers.png
+image: /covers/post-chatgpt-ram-part2.png
 draft: false
 ---
 

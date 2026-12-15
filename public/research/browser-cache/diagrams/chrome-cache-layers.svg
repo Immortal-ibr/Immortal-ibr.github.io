@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Which cache answered a request</title>
+  <desc id="desc">A request passes the renderer memory cache, an optional service worker, and Chrome's disk HTTP cache before it reaches the network, where a CDN cache and then the origin server can answer. Each layer is labeled with what DevTools shows and what happened in my run against immortal-ibr.github.io.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d5dce7"/></marker>
+  </defs>
+  <rect x="1" y="1" width="898" height="558" rx="8" fill="#111722" stroke="#344154" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" fill="#f2f5f9">
+    <text x="30" y="40" font-size="22" font-weight="bold">Which cache answered?</text>
+    <text x="30" y="65" font-size="15" fill="#afbdcc">A request goes down this stack and stops at the first layer that can answer it.</text>
+    <text x="410" y="100" font-size="14" font-weight="bold" fill="#8ea2b8">DevTools Size column  ·  my run on immortal-ibr.github.io</text>
+
+    <!-- row 0: page -->
+    <rect x="30" y="112" width="350" height="52" rx="5" fill="#1c2938" stroke="#738ba4"/>
+    <rect x="30" y="112" width="6" height="52" fill="#9aa8b8"/>
+    <text x="48" y="134" font-size="17" font-weight="bold">Page (renderer)</text>
+    <text x="48" y="154" font-size="14" fill="#afbdcc">asks for HTML, CSS, JS, fonts, images</text>
+    <text x="410" y="134" font-size="15">every request is listed</text>
+    <text x="410" y="154" font-size="14" fill="#afbdcc">first visit: 11 requests, 1.4 MB transferred</text>
+
+    <path d="M70 164 V180" stroke="#d5dce7" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <!-- row 1: memory cache -->
+    <rect x="30" y="182" width="350" height="52" rx="5" fill="#1c2938" stroke="#738ba4"/>
+    <rect x="30" y="182" width="6" height="52" fill="#f2cc60"/>
+    <text x="48" y="204" font-size="17" font-weight="bold">Memory cache</text>
+    <text x="48" y="224" font-size="14" fill="#afbdcc">Blink, inside the tab's renderer, RAM only</text>
+    <text x="410" y="204" font-size="15" font-family="Consolas, 'DejaVu Sans Mono', monospace" fill="#f2cc60">(memory cache)</text>
+    <text x="410" y="224" font-size="14" fill="#afbdcc">reload: script, CSS, images, fonts</text>
+
+    <path d="M70 234 V250" stroke="#d5dce7" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <text x="82" y="247" font-size="13" fill="#8ea2b8">miss</text>
+
+    <!-- row 2: service worker -->
+    <rect x="30" y="252" width="350" height="52" rx="5" fill="#1c2938" stroke="#738ba4" stroke-dasharray="6 4"/>
+    <rect x="30" y="252" width="6" height="52" fill="#b48cff"/>
+    <text x="48" y="274" font-size="17" font-weight="bold">Service worker</text>
+    <text x="48" y="294" font-size="14" fill="#afbdcc">only if the site registered one</text>
+    <text x="410" y="274" font-size="15" font-family="Consolas, 'DejaVu Sans Mono', monospace" fill="#b48cff">(ServiceWorker)</text>
+    <text x="410" y="294" font-size="14" fill="#afbdcc">my site has none</text>
+
+    <path d="M70 304 V320" stroke="#d5dce7" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <text x="82" y="317" font-size="13" fill="#8ea2b8">miss</text>
+
+    <!-- row 3: HTTP cache -->
+    <rect x="30" y="322" width="350" height="52" rx="5" fill="#1c2938" stroke="#738ba4"/>
+    <rect x="30" y="322" width="6" height="52" fill="#3cc0ae"/>
+    <text x="48" y="344" font-size="17" font-weight="bold">HTTP cache</text>
+    <text x="48" y="364" font-size="14" fill="#afbdcc">Chrome's network service, saved on disk</text>
+    <text x="410" y="344" font-size="15" font-family="Consolas, 'DejaVu Sans Mono', monospace" fill="#3cc0ae">(disk cache)</text>
+    <text x="410" y="364" font-size="14" fill="#afbdcc">second visit: all 10 requests, 0 B transferred</text>
+
+    <!-- network boundary -->
+    <path d="M30 396 H870" stroke="#4a5a70" stroke-width="1.5" stroke-dasharray="7 5"/>
+    <text x="410" y="389" font-size="13" fill="#8ea2b8">below this line the request crosses the network (Wireshark sees it)</text>
+    <path d="M70 374 V416" stroke="#d5dce7" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <text x="82" y="389" font-size="13" fill="#8ea2b8">miss</text>
+
+    <!-- row 4: CDN -->
+    <rect x="30" y="418" width="350" height="52" rx="5" fill="#1c2938" stroke="#738ba4"/>
+    <rect x="30" y="418" width="6" height="52" fill="#f0a04b"/>
+    <text x="48" y="440" font-size="17" font-weight="bold">Shared CDN cache</text>
+    <text x="48" y="460" font-size="14" fill="#afbdcc">Fastly, in front of GitHub Pages</text>
+    <text x="410" y="440" font-size="15" fill="#f0a04b">bytes transferred, <tspan font-family="Consolas, 'DejaVu Sans Mono', monospace">x-cache: HIT</tspan></text>
+    <text x="410" y="460" font-size="14" fill="#afbdcc">first visit: HIT, age 62 · reload: 304 from the CDN</text>
+
+    <path d="M70 470 V486" stroke="#d5dce7" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <text x="82" y="483" font-size="13" fill="#8ea2b8">miss</text>
+
+    <!-- row 5: origin -->
+    <rect x="30" y="488" width="350" height="52" rx="5" fill="#1c2938" stroke="#738ba4"/>
+    <rect x="30" y="488" width="6" height="52" fill="#6ea8ff"/>
+    <text x="48" y="510" font-size="17" font-weight="bold">Origin server</text>
+    <text x="48" y="530" font-size="14" fill="#afbdcc">GitHub Pages</text>
+    <text x="410" y="510" font-size="15" fill="#6ea8ff">bytes transferred, <tspan font-family="Consolas, 'DejaVu Sans Mono', monospace">x-cache: MISS</tspan></text>
+    <text x="410" y="530" font-size="14" fill="#afbdcc">reached only when the CDN copy is missing or stale</text>
+  </g>
+</svg>

@@ -1,0 +1,579 @@
+{
+ "description": "Three visits to https://immortal-ibr.github.io/ (first visit, about:blank then second visit, Reload). Chromium 150.0.7871.181 on Kali Linux (WSL2), fresh profile, --disable-quic. The TLS key log and raw pcap are not published.",
+ "captured": "2026-12-07",
+ "pcap_sha256": "ded0c0bf92a6123f4fb75747ca1588fe52b26540973cfb957cec631a65c9b280",
+ "devtools": [
+  {
+   "label": "visit1",
+   "requests": 11,
+   "rows": [
+    {
+     "url": "https://immortal-ibr.github.io/",
+     "method": "GET",
+     "wireStatus": 200,
+     "status": 200,
+     "fromDiskCache": false,
+     "encodedDataLength": 4522
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/ClientRouter.astro_astro_type_script_index_0_lang.jmhnZfFy.js",
+     "method": "GET",
+     "wireStatus": 200,
+     "status": 200,
+     "fromDiskCache": false,
+     "encodedDataLength": 5704
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/Base.CG6AW9HA.css",
+     "method": "GET",
+     "wireStatus": 200,
+     "status": 200,
+     "fromDiskCache": false,
+     "encodedDataLength": 9077
+    },
+    {
+     "url": "https://immortal-ibr.github.io/hero/hero-poster.webp",
+     "method": "GET",
+     "wireStatus": 200,
+     "status": 200,
+     "fromDiskCache": false,
+     "encodedDataLength": 73045
+    },
+    {
+     "url": "https://immortal-ibr.github.io/hero/hero.mp4",
+     "method": "GET",
+     "wireStatus": 206,
+     "status": 206,
+     "fromDiskCache": false,
+     "encodedDataLength": 1162303
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/inter-latin-400-normal.C38fXH4l.woff2",
+     "method": "GET",
+     "wireStatus": 200,
+     "status": 200,
+     "fromDiskCache": false,
+     "encodedDataLength": 23886
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/ibm-plex-mono-latin-500-normal.DSY6xOcd.woff2",
+     "method": "GET",
+     "wireStatus": 200,
+     "status": 200,
+     "fromDiskCache": false,
+     "encodedDataLength": 15067
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/space-grotesk-latin-700-normal.RjhwGPKo.woff2",
+     "method": "GET",
+     "wireStatus": 200,
+     "status": 200,
+     "fromDiskCache": false,
+     "encodedDataLength": 12992
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/inter-latin-400-italic.D1l0FflY.woff2",
+     "method": "GET",
+     "wireStatus": 200,
+     "status": 200,
+     "fromDiskCache": false,
+     "encodedDataLength": 25212
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/ibm-plex-mono-latin-400-normal.DMJ8VG8y.woff2",
+     "method": "GET",
+     "wireStatus": 200,
+     "status": 200,
+     "fromDiskCache": false,
+     "encodedDataLength": 14975
+    },
+    {
+     "url": "https://immortal-ibr.github.io/favicon.png",
+     "method": "GET",
+     "wireStatus": 200,
+     "status": 200,
+     "fromDiskCache": false,
+     "encodedDataLength": 32897
+    }
+   ]
+  },
+  {
+   "label": "visit2",
+   "requests": 10,
+   "rows": [
+    {
+     "url": "https://immortal-ibr.github.io/",
+     "method": "GET",
+     "status": 200,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/ClientRouter.astro_astro_type_script_index_0_lang.jmhnZfFy.js",
+     "method": "GET",
+     "status": 200,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/Base.CG6AW9HA.css",
+     "method": "GET",
+     "status": 200,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    },
+    {
+     "url": "https://immortal-ibr.github.io/hero/hero-poster.webp",
+     "method": "GET",
+     "status": 200,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/inter-latin-400-normal.C38fXH4l.woff2",
+     "method": "GET",
+     "status": 200,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/ibm-plex-mono-latin-500-normal.DSY6xOcd.woff2",
+     "method": "GET",
+     "status": 200,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/space-grotesk-latin-700-normal.RjhwGPKo.woff2",
+     "method": "GET",
+     "status": 200,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/inter-latin-400-italic.D1l0FflY.woff2",
+     "method": "GET",
+     "status": 200,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/ibm-plex-mono-latin-400-normal.DMJ8VG8y.woff2",
+     "method": "GET",
+     "status": 200,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    },
+    {
+     "url": "https://immortal-ibr.github.io/hero/hero.mp4",
+     "method": "GET",
+     "status": 206,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    }
+   ]
+  },
+  {
+   "label": "reload",
+   "requests": 11,
+   "rows": [
+    {
+     "url": "https://immortal-ibr.github.io/",
+     "method": "GET",
+     "wireStatus": 304,
+     "status": 200,
+     "fromDiskCache": false,
+     "encodedDataLength": 142
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/ClientRouter.astro_astro_type_script_index_0_lang.jmhnZfFy.js",
+     "method": "GET",
+     "requestServedFromCache": true,
+     "status": 200,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/Base.CG6AW9HA.css",
+     "method": "GET",
+     "requestServedFromCache": true,
+     "status": 200,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    },
+    {
+     "url": "https://immortal-ibr.github.io/hero/hero-poster.webp",
+     "method": "GET",
+     "requestServedFromCache": true,
+     "status": 200,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    },
+    {
+     "url": "https://immortal-ibr.github.io/hero/hero.mp4",
+     "method": "GET",
+     "status": 206,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/space-grotesk-latin-700-normal.RjhwGPKo.woff2",
+     "method": "GET",
+     "requestServedFromCache": true,
+     "status": 200,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/inter-latin-400-normal.C38fXH4l.woff2",
+     "method": "GET",
+     "requestServedFromCache": true,
+     "status": 200,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/inter-latin-400-italic.D1l0FflY.woff2",
+     "method": "GET",
+     "requestServedFromCache": true,
+     "status": 200,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/ibm-plex-mono-latin-400-normal.DMJ8VG8y.woff2",
+     "method": "GET",
+     "requestServedFromCache": true,
+     "status": 200,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    },
+    {
+     "url": "https://immortal-ibr.github.io/_astro/ibm-plex-mono-latin-500-normal.DSY6xOcd.woff2",
+     "method": "GET",
+     "requestServedFromCache": true,
+     "status": 200,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    },
+    {
+     "url": "https://immortal-ibr.github.io/favicon.png",
+     "method": "GET",
+     "status": 200,
+     "fromDiskCache": true,
+     "encodedDataLength": 0
+    }
+   ]
+  }
+ ],
+ "wireshark": {
+  "dns_frames": [
+   776,
+   777,
+   778,
+   779
+  ],
+  "document_stream": {
+   "tcp.stream": 11,
+   "client_hello": 784,
+   "get": 804,
+   "response_200": 822
+  },
+  "video": {
+   "range_get": 831,
+   "response_206": 888
+  },
+  "reload": {
+   "conditional_get": 2404,
+   "response_304": 2410
+  },
+  "frame_822_headers": [
+   [
+    ":status",
+    "200"
+   ],
+   [
+    "server",
+    "GitHub.com"
+   ],
+   [
+    "content-type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "last-modified",
+    "Sat, 14 Nov 2026 01:36:07 GMT"
+   ],
+   [
+    "access-control-allow-origin",
+    "*"
+   ],
+   [
+    "strict-transport-security",
+    "max-age=31556952"
+   ],
+   [
+    "etag",
+    "W/\"6af7bb07-2c48\""
+   ],
+   [
+    "expires",
+    "Mon, 07 Dec 2026 17:29:14 GMT"
+   ],
+   [
+    "cache-control",
+    "max-age=600"
+   ],
+   [
+    "content-encoding",
+    "gzip"
+   ],
+   [
+    "x-proxy-cache",
+    "MISS"
+   ],
+   [
+    "x-github-request-id",
+    "4F76:CBEB4:6B7839:6C1144:6B16EA90"
+   ],
+   [
+    "x-github-edge-region",
+    "[CDN location removed]"
+   ],
+   [
+    "accept-ranges",
+    "bytes"
+   ],
+   [
+    "date",
+    "Mon, 07 Dec 2026 17:32:16 GMT"
+   ],
+   [
+    "via",
+    "1.1 varnish"
+   ],
+   [
+    "age",
+    "62"
+   ],
+   [
+    "x-served-by",
+    "[CDN location removed]"
+   ],
+   [
+    "x-cache",
+    "HIT"
+   ],
+   [
+    "x-cache-hits",
+    "1"
+   ],
+   [
+    "x-timer",
+    "S1796664736.216042,VS0,VE3"
+   ],
+   [
+    "vary",
+    "Accept-Encoding"
+   ],
+   [
+    "x-fastly-request-id",
+    "faa4120a50d99bd4fa64270cecaa2b3ea434a8ad"
+   ],
+   [
+    "content-length",
+    "4108"
+   ]
+  ],
+  "frame_2404_headers": [
+   [
+    ":method",
+    "GET"
+   ],
+   [
+    ":authority",
+    "immortal-ibr.github.io"
+   ],
+   [
+    ":scheme",
+    "https"
+   ],
+   [
+    ":path",
+    "/"
+   ],
+   [
+    "cache-control",
+    "max-age=0"
+   ],
+   [
+    "sec-ch-ua",
+    "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\""
+   ],
+   [
+    "sec-ch-ua-mobile",
+    "?0"
+   ],
+   [
+    "sec-ch-ua-platform",
+    "\"Linux\""
+   ],
+   [
+    "upgrade-insecure-requests",
+    "1"
+   ],
+   [
+    "user-agent",
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+   ],
+   [
+    "accept",
+    "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+   ],
+   [
+    "sec-fetch-site",
+    "same-origin"
+   ],
+   [
+    "sec-fetch-mode",
+    "navigate"
+   ],
+   [
+    "sec-fetch-user",
+    "?1"
+   ],
+   [
+    "sec-fetch-dest",
+    "document"
+   ],
+   [
+    "accept-encoding",
+    "gzip, deflate, br, zstd"
+   ],
+   [
+    "accept-language",
+    "en-US,en;q=0.9"
+   ],
+   [
+    "if-none-match",
+    "W/\"6af7bb07-2c48\""
+   ],
+   [
+    "if-modified-since",
+    "Sat, 14 Nov 2026 01:36:07 GMT"
+   ],
+   [
+    "priority",
+    "u=0, i"
+   ]
+  ],
+  "frame_2410_headers": [
+   [
+    ":status",
+    "304"
+   ],
+   [
+    "date",
+    "Mon, 07 Dec 2026 17:32:36 GMT"
+   ],
+   [
+    "via",
+    "1.1 varnish"
+   ],
+   [
+    "cache-control",
+    "max-age=600"
+   ],
+   [
+    "etag",
+    "W/\"6af7bb07-2c48\""
+   ],
+   [
+    "expires",
+    "Mon, 07 Dec 2026 17:29:14 GMT"
+   ],
+   [
+    "age",
+    "82"
+   ],
+   [
+    "x-served-by",
+    "[CDN location removed]"
+   ],
+   [
+    "x-cache",
+    "HIT"
+   ],
+   [
+    "x-cache-hits",
+    "2"
+   ],
+   [
+    "x-timer",
+    "S1796664757.574325,VS0,VE0"
+   ],
+   [
+    "vary",
+    "Accept-Encoding"
+   ],
+   [
+    "x-fastly-request-id",
+    "62c68a59e25810de21472d05ede01bc1aff27bee"
+   ]
+  ],
+  "packets_to_185.199.108.0/22_between_5_and_24.7_s": 0
+ },
+ "simple_cache": {
+  "css": {
+   "file": "13fe0f88737c7989_0",
+   "size": 15481,
+   "magic": "0xfcfb6d1ba7725c30",
+   "version": 5,
+   "key_length": 125,
+   "key_hash": "0xc19bcfb9",
+   "key": "1/0/_dk_https://immortal-ibr.github.io https://immortal-ibr.github.io https://immortal-ibr.github.io/_astro/Base.CG6AW9HA.css",
+   "sha1_name_check": "13fe0f88737c7989",
+   "body_offset": "0x95",
+   "body_end": "0x2365",
+   "stored_gzip_bytes": 8912,
+   "stored_gzip_sha256": "ba41f52e14b1695c207a924c5a71f05d29cd8a5d0e95725fab7c8f611a8cfe8e",
+   "decoded_css_bytes": 46351,
+   "decoded_css_sha256": "2ce183b75ccd9309b6010704b2d8a316340298ddd16ebad775e13a5c3efc9f01",
+   "stream0_bytes": 6340,
+   "key_sha256_before_final_eof": true
+  },
+  "video": {
+   "headers_file": {
+    "file": "1283ad5819d4c3dd_0",
+    "size": 6562,
+    "magic": "0xfcfb6d1ba7725c30",
+    "version": 5,
+    "key_length": 114,
+    "key_hash": "0xce5ff11a",
+    "key": "1/0/_dk_https://immortal-ibr.github.io https://immortal-ibr.github.io https://immortal-ibr.github.io/hero/hero.mp4",
+    "sha1_name_check": "1283ad5819d4c3dd",
+    "stored_status_line": "HTTP/1.1 206"
+   },
+   "sparse_file": {
+    "file": "1283ad5819d4c3dd_s",
+    "size": 1163832,
+    "magic": "0xfcfb6d1ba7725c30",
+    "version": 9,
+    "key_length": 114,
+    "key_hash": "0xce5ff11a",
+    "key": "1/0/_dk_https://immortal-ibr.github.io https://immortal-ibr.github.io https://immortal-ibr.github.io/hero/hero.mp4",
+    "sha1_name_check": "1283ad5819d4c3dd",
+    "ranges": 73,
+    "range_bytes": 1161358,
+    "first_range": {
+     "header_at": "0x8a",
+     "offset": 0,
+     "length": 11007,
+     "crc32": "0x7a8ea30e",
+     "data_at": "0xaa"
+    },
+    "parsed_to_end": true
+   }
+  }
+ }
+}

@@ -4,7 +4,7 @@ published: 2026-11-01
 description: "A native Codex CLI memory study: disk sessions, bounded RAM records, failed frozen methods, and a fresh four-field join."
 tags: [DFIR, Memory Forensics, Windows, Codex, Volatility]
 category: Research
-image: /covers/post-chatgpt-windows-ram-memory-layers.png
+image: /covers/post-chatgpt-ram-part3.png
 draft: false
 ---
 

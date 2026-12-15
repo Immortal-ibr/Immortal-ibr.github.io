@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 310" role="img" aria-labelledby="title desc">
+  <title id="title">One page load can produce several HTTP requests</title>
+  <desc id="desc">The browser requests the HTML document. After reading that document it requests a stylesheet, a script, and an image. Each response has its own cache decision.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d5dce7"/></marker>
+  </defs>
+  <rect x="1" y="1" width="978" height="308" rx="8" fill="#111722" stroke="#344154" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" fill="#f2f5f9">
+    <text x="33" y="42" font-size="21" font-weight="bold">One page load, several responses</text>
+    <rect x="32" y="73" width="203" height="69" rx="5" fill="#1c2938" stroke="#738ba4"/>
+    <text x="48" y="103" font-size="19">Browser</text>
+    <text x="48" y="126" font-size="15" fill="#afbdcc">open immortal-ibr.github.io</text>
+    <path d="M237 108 H319" stroke="#d5dce7" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <text x="252" y="93" font-size="14" fill="#aebdca">GET /</text>
+    <rect x="324" y="73" width="250" height="69" rx="5" fill="#1c2938" stroke="#738ba4"/>
+    <text x="341" y="102" font-size="19">Web server / CDN</text>
+    <text x="341" y="126" font-size="15" fill="#afbdcc">200 HTML with asset links</text>
+    <path d="M449 143 V169 H156 M449 169 H758 M156 169 V187 M425 169 V187 M758 169 V187" stroke="#d5dce7" stroke-width="2.5" fill="none"/>
+    <text x="653" y="116" font-size="15" fill="#afbdcc">Browser parses the HTML</text>
+    <rect x="32" y="190" width="249" height="75" rx="5" fill="#1c2938" stroke="#738ba4"/>
+    <text x="47" y="216" font-size="16">GET /_astro/Base...css</text>
+    <text x="47" y="239" font-size="14" fill="#afbdcc">200 · Cache-Control: max-age=600</text>
+    <rect x="301" y="190" width="249" height="75" rx="5" fill="#1c2938" stroke="#738ba4"/>
+    <text x="316" y="216" font-size="16">GET /_astro/Client...js</text>
+    <text x="316" y="239" font-size="14" fill="#afbdcc">separate response and cache rule</text>
+    <rect x="570" y="190" width="376" height="75" rx="5" fill="#1c2938" stroke="#738ba4"/>
+    <text x="585" y="216" font-size="16">GET /hero/hero-poster.webp</text>
+    <text x="585" y="239" font-size="14" fill="#afbdcc">another response, another cache entry</text>
+    <text x="33" y="292" font-size="14" fill="#becbda">Each GET checks the browser's HTTP cache; a miss goes to the network. The responses have separate cache rules.</text>
+  </g>
+</svg>

@@ -4,7 +4,7 @@ published: 2026-11-01
 description: "Part 1 of the Windows RAM research: developing a bounded-record method, then testing it in Chrome and Edge."
 tags: [DFIR, Memory Forensics, Browser Forensics, Windows, ChatGPT, Volatility]
 category: Research
-image: /covers/post-chatgpt-windows-ram-memory-layers.png
+image: /covers/post-chatgpt-ram-part1.png
 draft: false
 ---
 

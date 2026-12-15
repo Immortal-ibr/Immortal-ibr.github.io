@@ -17,7 +17,7 @@ const d = post.data;
 const mins = readingTime(post.body ?? '');
 
 // A rail is only worth the space when there's real structure to navigate.
-const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
+const toc = headings.filter((h) => h.depth === 2 || (d.tocDepth === 3 && h.depth === 3));
 const showToc = toc.length >= 3;
 
 // Live repo stats, fetched at build time so they refresh on every deploy and
@@ -203,6 +203,7 @@ const ctas = [
       if (!entries.length) return;
 
       let queued = false;
+      let lastCurrent: { a: HTMLAnchorElement; el: HTMLElement } | null = null;
       const update = () => {
         queued = false;
         const line = 140; // a little below the top edge
@@ -216,6 +217,18 @@ const ctas = [
           current = entries[entries.length - 1];
         }
         for (const e of entries) e.a.classList.toggle('is-current', e === current);
+        // A long contents list scrolls inside its own panel; keep the current
+        // entry in view by moving only the panel, never the page.
+        if (current !== lastCurrent) {
+          lastCurrent = current;
+          const box = current.a.closest<HTMLElement>('.toc');
+          if (box && box.scrollHeight > box.clientHeight) {
+            const top = current.a.offsetTop;
+            const bottom = top + current.a.offsetHeight;
+            if (top < box.scrollTop + 48) box.scrollTop = top - 48;
+            else if (bottom > box.scrollTop + box.clientHeight - 48) box.scrollTop = bottom - box.clientHeight + 48;
+          }
+        }
       };
 
       // Throttled without depending on requestAnimationFrame alone: in a

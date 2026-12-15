@@ -1,0 +1,108 @@
+{
+  "date_utc": "2026-12-02",
+  "setup": "Kali WSL2 guest; isolated Chromium 150 profile; direct guest tcpdump; QUIC disabled; cache enabled; about:blank between visits; CDP page screenshots without cursor",
+  "pcap_sha256": "9ea8b20331a452bf9d6e897a4c4fdc0ef57c5deaf7fbfcd183852244c169e007",
+  "observations": [
+    {
+      "site": "https://immortal-ibr.github.io/",
+      "visit": 1,
+      "chromium": "Chrome/150.0.7871.181",
+      "navigation_wall_time_utc": "2026-12-02T10:12:34.591+00:00",
+      "requests_observed": 11,
+      "disk_hits_observed": 0,
+      "document_status": 200,
+      "document_from_disk_cache": false,
+      "document_from_service_worker": false,
+      "document_headers": {
+        "cache-control": "max-age=600",
+        "age": "0",
+        "etag": "W/\"6af7bb07-2c48\"",
+        "x-cache": "HIT"
+      },
+      "css": {
+        "path": "/_astro/Base.CG6AW9HA.css",
+        "status": 200,
+        "from_disk_cache": false,
+        "from_service_worker": false,
+        "wire_status_extra_info": 200,
+        "response_headers": {
+          "cache-control": "max-age=600",
+          "age": "0",
+          "etag": "W/\"6af7bb07-b50f\"",
+          "x-cache": "HIT",
+          "content-encoding": "gzip"
+        }
+      }
+    },
+    {
+      "site": "https://immortal-ibr.github.io/",
+      "visit": 2,
+      "chromium": "Chrome/150.0.7871.181",
+      "navigation_wall_time_utc": "2026-12-02T10:12:47.789+00:00",
+      "requests_observed": 10,
+      "disk_hits_observed": 10,
+      "document_status": 200,
+      "document_from_disk_cache": true,
+      "document_from_service_worker": false,
+      "css": {
+        "path": "/_astro/Base.CG6AW9HA.css",
+        "status": 200,
+        "from_disk_cache": true,
+        "from_service_worker": false,
+        "wire_status_extra_info": null
+      }
+    },
+    {
+      "site": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+      "visit": 1,
+      "chromium": "Chrome/150.0.7871.181",
+      "navigation_wall_time_utc": "2026-12-02T10:12:59.138+00:00",
+      "requests_observed": 86,
+      "disk_hits_observed": 0,
+      "document_status": 200,
+      "document_from_disk_cache": false,
+      "document_from_service_worker": false,
+      "document_headers": {
+        "cache-control": "public, max-age=3600",
+        "age": "3213",
+        "etag": "\"c5423f7286d2a3dcc9d7af77cb3ffce1\"",
+        "x-cache": "MISS, HIT, HIT"
+      }
+    },
+    {
+      "site": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+      "visit": 2,
+      "chromium": "Chrome/150.0.7871.181",
+      "navigation_wall_time_utc": "2026-12-02T10:13:11.827+00:00",
+      "requests_observed": 86,
+      "disk_hits_observed": 78,
+      "document_status": 200,
+      "document_from_disk_cache": true,
+      "document_from_service_worker": false
+    }
+  ],
+  "css_closed_profile_entry": {
+    "backend": "Linux Simple Cache",
+    "file": "13fe0f88737c7989_0",
+    "file_sha256": "78d37b6faa1dd24d63d25d9daef96ebf1d1b7e9239fab90618cf74d474b17d19",
+    "file_size": 15489,
+    "header_version": 5,
+    "key_length": 125,
+    "body_offset_hex": "0x95",
+    "stored_gzip_bytes": 8912,
+    "stored_gzip_sha256": "ba41f52e14b1695c207a924c5a71f05d29cd8a5d0e95725fab7c8f611a8cfe8e",
+    "decoded_css_bytes": 46351,
+    "decoded_css_sha256": "2ce183b75ccd9309b6010704b2d8a316340298ddd16ebad775e13a5c3efc9f01"
+  },
+  "wireshark_css": {
+    "tcp_stream": 5,
+    "http2_stream_id": 3,
+    "request_frame": 798,
+    "response_headers_frame": 806,
+    "repeat_interval_utc": [
+      "2026-12-02T10:12:47.789Z",
+      "2026-12-02T10:12:49.789Z"
+    ],
+    "packets_on_stream_in_repeat_interval": 0
+  }
+}

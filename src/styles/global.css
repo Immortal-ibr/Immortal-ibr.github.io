@@ -354,8 +354,8 @@ main{flex:1 0 auto;width:100%}
   grid-template-columns:minmax(0,1fr);
   max-width:calc(var(--read-wide) + var(--toc) + 10rem);margin:2.5rem auto 0;padding:0 1.5rem}
 @media(min-width:1100px){.doc-shell.has-toc{grid-template-columns:minmax(0,1fr) var(--toc)}}
-.doc-shell .doc-panel{margin:0;max-width:none}
-.article{max-width:var(--read-wide);margin-inline:auto;padding:2.75rem 2.5rem 2rem}
+.doc-shell .doc-panel{margin:0;max-width:none;min-width:0}
+.article{width:100%;min-width:0;max-width:var(--read-wide);margin-inline:auto;padding:2.75rem 2.5rem 2rem}
 .article header{margin-bottom:2rem}
 .article h1{font-family:var(--font-display);font-style:normal;font-weight:700;
   font-size:clamp(2rem,5.5vw,3rem);line-height:1.05;letter-spacing:-.02em;margin:.8rem 0 0;overflow-wrap:anywhere}
@@ -374,7 +374,7 @@ main{flex:1 0 auto;width:100%}
 .cta-box{margin:2rem 0 0;padding:1.25rem 1.4rem;border-radius:12px;display:flex;flex-wrap:wrap;
   gap:.75rem;align-items:center}
 .cta-box .info{font-family:var(--font-mono);font-size:.72rem;color:hsl(var(--muted-foreground));width:100%;margin:0 0 .2rem}
-.prose{font-size:1.09rem;line-height:1.8;color:rgba(255,255,255,.88)}
+.prose{min-width:0;font-size:1.09rem;line-height:1.8;color:rgba(255,255,255,.88)}
 .prose>:first-child{margin-top:0}
 .prose h2,.prose h3{font-family:var(--font-display);font-style:normal;font-weight:600;
   color:hsl(var(--foreground));letter-spacing:-.012em;line-height:1.2}
@@ -388,17 +388,18 @@ main{flex:1 0 auto;width:100%}
 .prose a{color:rgba(190,235,255,.95);text-decoration:underline;text-underline-offset:2px;
   text-decoration-color:rgba(190,235,255,.4)}
 .prose a:hover{text-decoration-color:rgba(190,235,255,.95)}
-.prose img{border-radius:8px}
+.prose img{display:block;max-width:100%;height:auto;border-radius:8px}
 .prose hr{border:none;border-top:1px solid rgba(255,255,255,.1);margin:2.5rem 0}
-.prose table{width:100%;border-collapse:collapse;margin:0 0 1.4rem;font-size:.95rem;display:block;overflow-x:auto}
+.prose table{width:100%;max-width:100%;border-collapse:collapse;margin:0 0 1.4rem;font-size:.95rem;display:block;overflow-x:auto}
 .prose th,.prose td{text-align:left;padding:.55rem .7rem;border-bottom:1px solid rgba(255,255,255,.1)}
 .prose th{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;
   color:hsl(var(--muted-foreground));font-weight:500}
 blockquote{margin:1.7rem 0;padding-left:1.2rem;border-left:2px solid rgba(190,235,255,.5);
   color:hsl(var(--muted-foreground));font-family:var(--font-display);font-size:1.2rem;line-height:1.5}
 code{font-family:var(--font-mono);font-size:.88em}
-:not(pre)>code{background:rgba(0,0,0,.32);padding:.14em .42em;border-radius:4px}
-pre{background:oklch(13% .02 265)!important;border:1px solid var(--edge);border-radius:10px;
+:not(pre)>code{background:rgba(0,0,0,.32);padding:.14em .42em;border-radius:4px;
+  overflow-wrap:anywhere;word-break:break-word}
+pre{max-width:100%;background:oklch(13% .02 265)!important;border:1px solid var(--edge);border-radius:10px;
   padding:2.75rem 1.15rem 1rem;overflow-x:auto;font-size:.85rem;line-height:1.6;margin:0 0 1.3rem;position:relative}
 pre code{background:none;padding:0}
 /* Language header, like Notion's /code block and 0xstrawhat's writeups: the
