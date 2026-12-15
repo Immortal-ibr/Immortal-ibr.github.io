@@ -41,3 +41,6 @@ src/assets/images/Smart_profile.jpg
 
 # design mockups (local only)
 design-previews/
+
+# local build scripts for covers and figures (not published)
+scripts/build_*.py
